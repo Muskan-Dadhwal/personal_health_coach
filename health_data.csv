@@ -1,0 +1,5 @@
+Name,Weight,Height,BMI,Category,Calories,Goal
+Mohit,56.0,1.8,17.28,Underweight,1680.0,muscle_gain
+Sandeep,52.0,1.5,23.11,Normal weight,1560.0,maintain
+Muskan,55.0,1.4,28.06,Overweight,1650.0,mainatin
+Naman,100.0,2.1,22.68,Normal weight,3000.0,weight_loss
